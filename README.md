@@ -1,0 +1,1 @@
+# gra-8-bit-kurzajka
